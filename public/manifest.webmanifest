@@ -1,0 +1,11 @@
+{
+  "id": "/", "name": "Hanzi Grove", "short_name": "Hanzi Grove", "lang":"en",
+  "description": "Six-step Mandarin lessons and spaced flashcard reviews.",
+  "start_url": "/", "scope": "/", "display": "standalone",
+  "background_color": "#f8f5ec", "theme_color": "#155c49",
+  "icons": [
+    {"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/mask-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
